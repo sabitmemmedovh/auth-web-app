@@ -1,0 +1,19 @@
+# Node modules root ve alt projelerde
+/node_modules
+**/node_modules
+
+# Env dosyaları
+.env
+**/.env
+
+# Build / dist
+/build
+/dist
+**/build
+**/dist
+
+# Logs
+*.log
+
+# VSCode
+.vscode
